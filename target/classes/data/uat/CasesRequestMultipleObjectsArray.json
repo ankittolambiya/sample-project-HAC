@@ -1,0 +1,65 @@
+{
+  "azCorporateContractNumber": "BS395718972",
+  "productCode": "PCJLRC25",
+  "bpCaseNumber": "PPPOOOHHH",
+  "caseCreationDate": "2025-06-03T16:11:10.643Z",
+  "deviceModel": "HomeCharger_RangeRover_EU_Fascia1_7kW",
+  "incident": {
+    "incidentType": "XP017",
+    "incidentFaults": [
+      "KB501",
+      "KA704"
+    ],
+    "location": {
+      "countryCode": "ES",
+      "city": "Valencia",
+      "street": "Av. del Professor López Piñero",
+      "postCode": "46013",
+      "streetNumber": "7"
+    }
+  },
+  "involvedPersons": [
+    {
+      "roles": [
+        "IP"
+      ],
+      "firstName": "Max",
+      "lastName": "Mustermann",
+      "genderIdentity": "Male",
+      "emails": [
+        {
+          "email": "max.mustermann@example.at"
+        },
+        {
+          "email": "mustermann.max@example.at"
+        }
+      ],
+      "phoneNumbers": [
+        {
+          "phoneNumber": "+436801112773",
+          "phoneNumberType": "Mobile"
+        },
+        {
+          "phoneNumber": "+436123311231",
+          "phoneNumberType": "Landline"
+        }
+      ],
+      "addresses": [
+        {
+          "countryCode": "NL",
+          "city": "Netherlands",
+          "street": "Damrak 36",
+          "streetNumber": "8",
+          "postCode": "1012J"
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "propertyType": "GEB",
+      "propertyCode": "B",
+      "buildingDescription": "S15"
+    }
+  ]
+}

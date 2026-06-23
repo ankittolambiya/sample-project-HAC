@@ -1,0 +1,41 @@
+{
+  "azCorporateContractNumber": "BS395718972",
+  "incident": {
+    "incidentType": "XP083",
+    "incidentFaults": [
+      "KA704"
+    ],
+    "location": {
+      "countryCode": "ES"
+    }
+  },
+  "involvedPersons": [
+    {
+      "roles": [
+        "IP"
+      ],
+      "firstName": "Max",
+      "lastName": "Mustermann",
+      "genderIdentity": "Other",
+      "phoneNumbers": [
+        {
+          "phoneNumber": "+436801112773"
+        }
+      ],
+      "addresses": [
+        {
+          "countryCode": "NL",
+          "city": "Spain",
+          "street": "Damrak 36",
+          "streetNumber": "8",
+          "postCode": "1012J"
+        }
+      ]
+    }
+  ],
+  "properties": [
+    {
+      "propertyType": "GEB"
+    }
+  ]
+}

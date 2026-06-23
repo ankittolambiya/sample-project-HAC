@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="POST Cases">
+
+    <test name="POST Cases Test">
+        <classes>
+            <class name="com.allianz.ta.capella.cases.post.PostCasesTest"/>
+        </classes>
+    </test>
+
+    <test name="POST Cases Negative Test">
+        <classes>
+            <class name="com.allianz.ta.capella.cases.post.PostCasesNegativeTest"/>
+        </classes>
+    </test>
+
+</suite>

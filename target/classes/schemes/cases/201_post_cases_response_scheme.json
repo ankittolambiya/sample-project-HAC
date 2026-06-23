@@ -1,0 +1,19 @@
+{
+  "type": "object",
+  "properties": {
+    "caseId": {
+      "type": "string",
+      "description": "Technical id of the created case"
+    },
+    "azCaseNumber": {
+      "type": "string",
+      "description": "Customer-facing case number in the AzP system"
+    }
+  },
+  "required": [
+    "caseId",
+    "azCaseNumber"
+  ],
+  "additionalProperties": false,
+  "$schema": "http://json-schema.org/draft-04/schema#"
+}

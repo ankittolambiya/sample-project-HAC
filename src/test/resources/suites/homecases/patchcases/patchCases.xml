@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name=" PATCH Cases">
+
+    <test name="PATCH Cases Test">
+        <classes>
+            <class name="com.allianz.ta.capella.cases.patch.PatchCasesTest"/>
+        </classes>
+    </test>
+
+    <test name="PATCH Cases Negative Test">
+        <classes>
+            <class name="com.allianz.ta.capella.cases.patch.PatchCasesNegativeTest"/>
+        </classes>
+    </test>
+
+</suite>

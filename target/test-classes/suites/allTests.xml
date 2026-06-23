@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Home cases management Tests">
+
+    <suite-files>
+        <suite-file path="homecases/postcases/postCases.xml"/>
+        <suite-file path="homecases/patchcases/patchCases.xml"/>
+    </suite-files>
+
+    <listeners>
+        <listener class-name="com.allianz.ta.zephyr.listeners.ZephyrReportingListener"/>
+        <listener class-name="com.allianz.utils.listeners.AllureListener"/>
+    </listeners>
+
+</suite>
